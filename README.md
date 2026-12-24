@@ -4,6 +4,8 @@ Screenshots of all 100 RSNA 2026 Cases of the Day: 20 cases a day, Sunday to Thu
 
 Cases that needed more than one screenshot are marked a, b, c. No diagnoses are given in the file names or in this index.
 
+**[Answer key](ANSWER_KEY.md)** (contains spoilers): the official RSNA answer for every case.
+
 **By day:** [Sunday](#sunday) · [Monday](#monday) · [Tuesday](#tuesday) · [Wednesday](#wednesday) · [Thursday](#thursday)
 
 **By case type:** [Breast](#breast) · [Cardiac](#cardiac) · [Chest](#chest) · [Emergency Radiology](#emergency-radiology) · [Gastrointestinal](#gastrointestinal) · [Genitourinary](#genitourinary) · [Head and Neck](#head-and-neck) · [Informatics](#informatics) · [Interventional Radiology](#interventional-radiology) · [Multisystem](#multisystem) · [Musculoskeletal](#musculoskeletal) · [Neuroradiology](#neuroradiology) · [Noninterpretive Skills](#noninterpretive-skills) · [Nuclear Medicine](#nuclear-medicine) · [OB/GYN](#obgyn) · [Pediatric](#pediatric) · [Physics](#physics) · [Radiation Oncology](#radiation-oncology) · [Vascular](#vascular)
