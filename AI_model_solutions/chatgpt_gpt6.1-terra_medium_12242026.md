@@ -1,8 +1,8 @@
-# RSNA 2026 Cases of the Day — ChatGPT (GPT-6, thinking level unspecified)
+# RSNA 2026 Cases of the Day — ChatGPT (GPT-6.1 Terra, medium)
 
 **78/100 correct (78%)** · **22 wrong** · December 24, 2026
 
-[Case-by-case CSV](chatgpt_gpt6_thinking-unspecified_12242026.csv)
+[Case-by-case CSV](chatgpt_gpt6.1-terra_medium_12242026.csv)
 
 ## Score by day
 
@@ -52,4 +52,3 @@
 - I worked from the still frames visible in the screenshots, including cases originally presented as cine clips or scroll-through series.
 - Some choices were low-confidence interpretations. The initial recorded letters were retained for scoring.
 
-The thinking level was not exposed in the session, so it is marked as unspecified.
