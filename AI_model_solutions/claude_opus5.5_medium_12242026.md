@@ -1,10 +1,10 @@
-# Claude Opus 5.5 (low thinking): RSNA 2026 Cases of the Day
+# Claude Opus 5.5 (medium thinking): RSNA 2026 Cases of the Day
 
 > **Spoilers below.** To quiz yourself first, go back to the [case index](../README.md).
 
 **Score: 81 of 100 right, 19 wrong.** Solved and scored on December 24, 2026.
 
-Every answer is in [claude_opus5.5_low_12242026.csv](claude_opus5.5_low_12242026.csv), with the case number, Claude's answer, the correct answer from the [answer key](../ANSWER_KEY.md), and right/wrong.
+Every answer is in [claude_opus5.5_medium_12242026.csv](claude_opus5.5_medium_12242026.csv), with the case number, Claude's answer, the correct answer from the [answer key](../ANSWER_KEY.md), and right/wrong.
 
 ## Score by day
 
@@ -49,5 +49,4 @@ Every answer is in [claude_opus5.5_low_12242026.csv](claude_opus5.5_low_12242026
 ## Confidence and limits
 
 - **Confidence:** Claude did not record confidence ratings before scoring. A few misses were close calls between its top two choices: 076 (adamantinoma vs. osteofibrous dysplasia), 098 (abdominal ectopic vs. rudimentary horn pregnancy) and 079 (speed-of-sound variation vs. attenuating tissue).
-- **Thinking level:** no thinking level was set explicitly for the session; "low" is the label used in the file name.
 - **Images:** Claude saw only the screenshots, so any scrollable or video images were single still frames.
